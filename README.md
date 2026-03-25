@@ -1,6 +1,6 @@
 # NgTemplate
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.0.0.
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.0.0 and node 16.20.2.
 
 ## Development server
 
