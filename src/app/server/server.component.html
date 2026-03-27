@@ -1,2 +1,7 @@
-<p>Server component ID: {{ serverId }} - Status: {{ serverStatus }} </p>
-<!-- <p>Server component ID: {{ serverId }} - Status: {{ getServerStatus() }} </p> -->
+<!-- <p>Server component ID: {{ serverId }} - Status: {{ serverStatus }} </p> -->
+<!-- <p class="font-color" [ngStyle]="{backgroundColor: getColor()}">Server component ID: {{ serverId }} - Status: {{ getServerStatus() }} </p> -->
+<p  [ngStyle]="{backgroundColor: getColor()}"
+
+[ngClass]="{online: getServerStatus() === 'online'}"> 
+Server component ID: {{ serverId }} - Status: {{ getServerStatus() }} 
+</p>

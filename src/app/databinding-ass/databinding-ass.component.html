@@ -1,0 +1,17 @@
+<p>databinding-ass works!</p>
+
+<input 
+    type="text" 
+    class="govuk-input govuk-!-width-two-thirds"
+    [(ngModel)]="username"
+>
+
+<p>{{username}}</p>
+<button
+    type="submit"
+    class="govuk-button govuk-body" 
+    [disabled]="!username.trim()" 
+    (click)="onClickClearUsername()">
+    Clear Username
+</button>
+

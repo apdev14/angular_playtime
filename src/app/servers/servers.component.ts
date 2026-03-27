@@ -8,7 +8,11 @@ import { Component, OnInit } from '@angular/core';
 export class ServersComponent implements OnInit {
   allowNewServer = false;
   serverCreationStatus = 'No server was created!';
-  serverName = "Testserver";
+  serverName = "New server name";
+  serverCreated = false;
+  servers = ["Testserver", "Testserver 2"];
+  showSecret = false;
+  clickArr = []
 
   constructor() {
     setTimeout(() => {
@@ -20,7 +24,15 @@ export class ServersComponent implements OnInit {
   }
 
   onCreateServer() {
+    this.serverCreated = true;
+    this.servers.push(this.serverName);
     this.serverCreationStatus = 'Server was created! Name is ' + this.serverName;
+  }
+
+  onClickBtn() {
+    this.showSecret = !this.showSecret;
+    this.clickArr.push(this.clickArr.length + 1)
+    // this.clickArr.push(new Date())
   }
 
   onUpdateServerName(event: any) {
